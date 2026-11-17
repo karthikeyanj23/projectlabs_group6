@@ -1,0 +1,199 @@
+Borough,Bedroom Category,Count of rents,Median
+Barking And Dagenham,-1,10,726
+Barking And Dagenham,0,0,0
+Barking And Dagenham,1,230,1350
+Barking And Dagenham,2,430,1700
+Barking And Dagenham,3,240,2000
+Barking And Dagenham,4,30,2400
+Barnet,-1,20,825
+Barnet,0,90,1150
+Barnet,1,720,1475
+Barnet,2,1320,1775
+Barnet,3,480,2400
+Barnet,4,220,3275
+Bexley,-1,10,776
+Bexley,0,30,975
+Bexley,1,240,1290
+Bexley,2,420,1600
+Bexley,3,300,1950
+Bexley,4,80,2500
+Brent,-1,140,726
+Brent,0,90,1213
+Brent,1,410,1650
+Brent,2,600,2000
+Brent,3,260,2500
+Brent,4,110,3200
+Bromley,-1,20,751
+Bromley,0,50,1000
+Bromley,1,770,1300
+Bromley,2,1080,1650
+Bromley,3,440,1990
+Bromley,4,160,2600
+Camden,-1,20,875
+Camden,0,150,1285
+Camden,1,370,1800
+Camden,2,310,2500
+Camden,3,140,3250
+Camden,4,40,3999
+City Of London,-1,0,0
+City Of London,0,10,1850
+City Of London,1,60,2350
+City Of London,2,40,3100
+City Of London,3,0,0
+City Of London,4,0,0
+Croydon,-1,30,676
+Croydon,0,40,1050
+Croydon,1,540,1250
+Croydon,2,800,1575
+Croydon,3,370,2000
+Croydon,4,110,2400
+Ealing,-1,150,793
+Ealing,0,60,1300
+Ealing,1,540,1550
+Ealing,2,730,1900
+Ealing,3,190,2450
+Ealing,4,120,3000
+Enfield,-1,40,776
+Enfield,0,30,1148
+Enfield,1,270,1350
+Enfield,2,440,1675
+Enfield,3,310,2070
+Enfield,4,90,2900
+Greenwich,-1,60,700
+Greenwich,0,60,1215
+Greenwich,1,700,1555
+Greenwich,2,1280,1900
+Greenwich,3,480,2162
+Greenwich,4,110,2700
+Hackney,-1,10,925
+Hackney,0,40,1280
+Hackney,1,360,2000
+Hackney,2,470,2350
+Hackney,3,200,3055
+Hackney,4,60,3850
+Hammersmith And Fulham,-1,10,871
+Hammersmith And Fulham,0,100,1350
+Hammersmith And Fulham,1,490,1800
+Hammersmith And Fulham,2,670,2230
+Hammersmith And Fulham,3,180,3300
+Hammersmith And Fulham,4,120,4700
+Haringey,-1,10,721
+Haringey,0,50,1100
+Haringey,1,270,1600
+Haringey,2,400,1925
+Haringey,3,190,2400
+Haringey,4,110,3500
+Harrow,-1,20,836
+Harrow,0,60,1000
+Harrow,1,300,1400
+Harrow,2,570,1745
+Harrow,3,300,2236
+Harrow,4,150,2900
+Havering,-1,10,801
+Havering,0,10,1000
+Havering,1,340,1250
+Havering,2,640,1550
+Havering,3,510,1900
+Havering,4,110,2400
+Hillingdon,-1,30,675
+Hillingdon,0,70,1020
+Hillingdon,1,410,1300
+Hillingdon,2,710,1628
+Hillingdon,3,520,1840
+Hillingdon,4,120,2425
+Hounslow,-1,50,826
+Hounslow,0,30,1195
+Hounslow,1,340,1500
+Hounslow,2,440,1800
+Hounslow,3,200,2300
+Hounslow,4,70,3250
+Islington,-1,10,967
+Islington,0,30,1400
+Islington,1,510,1975
+Islington,2,520,2500
+Islington,3,160,3100
+Islington,4,50,4500
+Kensington And Chelsea,-1,30,1123
+Kensington And Chelsea,0,330,1579
+Kensington And Chelsea,1,520,2600
+Kensington And Chelsea,2,620,3510
+Kensington And Chelsea,3,220,5954
+Kensington And Chelsea,4,70,8450
+Kingston Upon Thames,-1,40,750
+Kingston Upon Thames,0,10,1300
+Kingston Upon Thames,1,210,1380
+Kingston Upon Thames,2,350,1700
+Kingston Upon Thames,3,170,2250
+Kingston Upon Thames,4,60,2875
+Lambeth,-1,10,721
+Lambeth,0,80,1350
+Lambeth,1,610,1800
+Lambeth,2,770,2250
+Lambeth,3,310,2867
+Lambeth,4,100,3950
+Lewisham,-1,170,893
+Lewisham,0,170,1150
+Lewisham,1,970,1450
+Lewisham,2,1280,1750
+Lewisham,3,480,2200
+Lewisham,4,180,3000
+Merton,-1,30,801
+Merton,0,20,1200
+Merton,1,210,1500
+Merton,2,550,1750
+Merton,3,240,2400
+Merton,4,90,3750
+Newham,-1,60,726
+Newham,0,140,1475
+Newham,1,1040,1654
+Newham,2,1160,1967
+Newham,3,490,2250
+Newham,4,90,2575
+Redbridge,-1,30,776
+Redbridge,0,20,1100
+Redbridge,1,370,1400
+Redbridge,2,640,1700
+Redbridge,3,340,2100
+Redbridge,4,120,2650
+Richmond Upon Thames,-1,30,850
+Richmond Upon Thames,0,20,1085
+Richmond Upon Thames,1,140,1475
+Richmond Upon Thames,2,210,2000
+Richmond Upon Thames,3,130,2600
+Richmond Upon Thames,4,50,4250
+Southwark,-1,30,826
+Southwark,0,50,1550
+Southwark,1,960,1800
+Southwark,2,1210,2250
+Southwark,3,380,2750
+Southwark,4,150,3475
+Sutton,-1,10,776
+Sutton,0,40,956
+Sutton,1,490,1250
+Sutton,2,720,1575
+Sutton,3,240,2000
+Sutton,4,60,2500
+Tower Hamlets,-1,30,855
+Tower Hamlets,0,70,1723
+Tower Hamlets,1,620,1850
+Tower Hamlets,2,690,2250
+Tower Hamlets,3,260,2750
+Tower Hamlets,4,70,3875
+Waltham Forest,-1,40,716
+Waltham Forest,0,30,1175
+Waltham Forest,1,560,1400
+Waltham Forest,2,750,1700
+Waltham Forest,3,330,2135
+Waltham Forest,4,90,2575
+Wandsworth,-1,100,1029
+Wandsworth,0,40,1450
+Wandsworth,1,850,1900
+Wandsworth,2,1090,2320
+Wandsworth,3,470,2994
+Wandsworth,4,210,4043
+Westminster,-1,90,1006
+Westminster,0,110,1647
+Westminster,1,400,2492
+Westminster,2,330,3354
+Westminster,3,120,4471
+Westminster,4,40,6336
